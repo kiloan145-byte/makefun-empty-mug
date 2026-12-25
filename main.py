@@ -4,7 +4,8 @@ The program writes a single witty text (under 160 characters) to
 $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to /output/entry.txt.
 Standard library only.
 
-Rebuild angle: the mug is not just begging, it is about to defect.
+Rebuild angle: the mug is not just begging, it is about to defect
+to a rival owner.
 A named rival (Dave from accounting) has already claimed it in
 Sharpie, so the owner loses the mug permanently unless the refill
 lands by 3:05. Empty since 11 makes the neglect counted, and the
