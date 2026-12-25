@@ -3,14 +3,20 @@
 The program writes a single witty text (under 160 characters) to
 $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to /output/entry.txt.
 Standard library only.
+
+Rebuild angle: the mug is not just begging, it is about to defect.
+A named rival (Dave from accounting) has already claimed it in
+Sharpie, so the owner loses the mug permanently unless the refill
+lands by 3:05. Empty since 11 makes the neglect counted, and the
+threat lands in the final word.
 """
 
 import os
 
 TEXT = (
-    "hi, your mug. it's 3pm, i'm empty, and the desk plant just "
-    "offered me its water. please refill me before i accept "
-    "charity from a fern."
+    "hi, your mug. it's 3pm, empty since 11, and Dave from "
+    "accounting already wrote his name on my bottom in Sharpie. "
+    "refill me by 3:05 or i'm his permanently."
 )
 
 
